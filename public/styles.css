@@ -1,0 +1,235 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f4f5f7;
+    color: #111;
+}
+.logo{
+    padding : 2%;
+}
+
+/* FORM */
+
+.form-section{
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+}
+
+.form-section h2{
+    font-size: 42px;
+    margin-bottom: 35px;
+    text-transform: capitalize;
+}
+
+#blogform{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 60px;
+}
+
+#blogform div{
+    display: flex;
+    flex-direction: column;
+}
+
+#blogform label{
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+#blogform input,
+#blogform select,
+#blogform textarea{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 17px;
+    outline: none;
+}
+
+#blogform textarea{
+    min-height: 130px;
+    resize: none;
+}
+
+#blogform button{
+    width: 190px;
+    height: 55px;
+    background: #00154f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* BLOG SECTION */
+
+.blog-container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.blog-container h2{
+    font-size: 42px;
+    margin-bottom: 35px;
+    text-transform: capitalize;
+}
+
+.blog-grid{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* BLOG CARD */
+
+.blog-card{
+    width: 100%;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+    padding-bottom: 0;
+}
+
+/* IMAGE SECTION */
+
+.blog-card img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMATION BOX */
+.blog-card .badge,
+.blog-card h3,
+.blog-card .author,
+.blog-card p:not(.author){
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.blog-card .badge{
+    display: inline-block;
+    margin-top: 70px;
+    background: #000657;
+    color: #e6e38c;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 19px;
+}
+
+.blog-card h3{
+    margin-top: 28px;
+    font-size: 54px;
+    line-height: 1.2;
+    color: #111;
+}
+
+.blog-card .author{
+    margin-top: 24px;
+    font-size: 28px;
+    color: #666;
+}
+
+.blog-card p:not(.author){
+    margin-top: 24px;
+    margin-bottom: 70px;
+    font-size: 26px;
+    line-height: 2;
+    color: #333;
+}
+
+/* This makes information section visually equal to image */
+.blog-card{
+    min-height: 1000px;
+}
+
+.delete-btn{
+    width: 190px;
+    height: 55px;
+    margin: 5%;
+    background: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+
+.edit-btn{
+    width: 190px;
+    height: 55px;
+    margin: 5%;
+    background: #05a507;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#editBlogForm{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 60px;
+}
+
+#editBlogForm div{
+    display: flex;
+    flex-direction: column;
+}
+
+#editBlogForm label{
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+#editBlogForm input,
+#editBlogForm select,
+#editBlogForm textarea{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 17px;
+    outline: none;
+}
+
+#editBlogForm textarea{
+    min-height: 130px;
+    resize: none;
+}
+
+#editBlogForm button{
+    width: 190px;
+    height: 55px;
+    background: #00154f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.delete-icon{
+    width: 20px;
+    height: 20px;
+}

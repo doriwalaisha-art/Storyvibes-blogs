@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+        <div class="logo"><h1>Story<span>Vibes</span><h1></div>
+    <!-- <nav class="navbar">
+        <div class="logo"><h2>Story</h2><span><h2>Vibes</h2></span></div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#create=blog">Create Blog</a></li>
+        </ul>
+    </nav> -->
+
+    <section id="create-blog" class="form-section">
+        <h2>story</h2>
+            <form id="blogform">
+                <div>
+                <label for="author">author</label>
+                <input type="text" id="author" name="author" required><br><br>
+                
+                <label for="title">title</label>
+                <input type="text" id="title" name="title" required>
+                </div>
+
+                <div>
+                <label for="category">Select Category</label>
+                <select id="category" name="category" required onchange="if(this.value == 'add') location = '/category'">
+                    <option value="">select category</option>
+                    <% categories.forEach (cat => {%>
+                        <option value="<%= cat.name %>"><%= cat.name %></option>
+                     <% }) %>
+                     <option value="add">+Add Category</option>
+        
+                </select>
+                <br><br>
+                <label for="description">Description</label>
+                 <textarea id="description" name="description" required></textarea>
+                 </div>
+                 <button type="submit">Submit Blog</button>
+
+            </form>
+    </section>
+
+    <section class="blog-container">
+        <h2>blogs</h2>
+        <div id="bloglist" class="blog-grid">
+
+        </div>
+    </section>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>category</title>
+    <link rel="stylesheet" href="/category.css">
+</head>
+<body>
+    <h1>Manage category</h1>
+
+    <form action="/category/add" method="post">
+        <label for="cname">Category Name:</label>
+        <input type="text" name="name" id="cname" required>
+        <button type="submit">Add Category</button>
+    </form>
+
+    <h2>All categories</h2>
+
+    <ul>
+        <% categories.forEach(cat => { %>
+            <li>
+                <%= cat.name %>
+                <a href="/category/delete/<%= cat._id %>"> <img src="/images/trash.png" alt="Delete" class="delete-icon"></a>
+            </li>
+        <% }) %>
+    </ul>
+</body>
+
+<a href="/">
+    <img src="/images/back-to-home.png" alt="" class="back-to-home-icon">
+</a>
+</html>

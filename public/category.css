@@ -1,0 +1,96 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 40px;
+}
+
+h1{
+    text-align: center;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+form{
+    background: white;
+    padding: 20px;
+    width: 400px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #444;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #050a64;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background-color: #444;
+}
+
+h2{
+    text-align: center;
+    margin-top: 40px;
+    color: #333;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    width: 400px;
+    margin: 20px auto;
+}
+
+li{
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.delete-icon{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+.back-to-home-icon{
+    width: 70px;
+    height: 70px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.delete-icon:hover{
+    transform: scale(1.2);
+}
